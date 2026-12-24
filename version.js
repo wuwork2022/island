@@ -1,0 +1,1 @@
+window.APP_VER={code:1,name:'2026.12.24'};

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<title>記帳島</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="記帳島">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#3a63d6">
+<meta name="format-detection" content="telephone=no">
+<meta name="robots" content="noindex">
+<link rel="apple-touch-icon" href="img/app-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="css/paper.css">
+<link rel="stylesheet" href="css/quest.css">
+<script type="importmap">{"imports":{"three":"./island/vendor/three.module.min.js"}}</script>
+<script src="version.js"></script>
+</head><body>
+<div id="phone" data-s="home" data-tab="home" data-w="top">
+  <canvas id="c" aria-label="3D 小島，點一下看整個島"></canvas>
+  <div class="shade"></div>
+  <div id="tags"></div>
+  <div id="chat"></div>
+  <button id="say" hidden></button>
+  <button id="knock"></button>
+  <div id="amount"></div>
+  <div class="corner"><button class="tb" id="bell" data-news aria-label="布告欄"><svg class="i" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15zM10 21h4"/></svg></button><button class="tb" data-set aria-label="設定"><svg class="i" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h9M17 7h3M4 17h3M11 17h9M15 4.5v5M9 14.5v5"/></svg></button></div>
+  <div id="grow" hidden></div>
+  <button class="expand" data-shell="expand" aria-label="看整個島"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6M4 20l7-7"/></svg></button>
+  <div class="hud"><button data-shell="home"><svg class="i" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 5l-7 7 7 7"/></svg>首頁</button><button id="dive" data-shell="dive"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v15M6 13l6 6 6-6"/></svg><b>潛下去</b></button><button id="order" data-shell="arrange"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M3 12h18M12 3l-3 3M12 3l3 3M12 21l-3-3M12 21l3-3M3 12l3-3M3 12l3 3M21 12l-3-3M21 12l-3 3"/></svg>自己排</button></div>
+  <div id="lid"></div>
+  <div id="info" class="off" aria-live="polite"></div>
+  <div id="arrange" aria-live="polite"></div>
+  <button id="peek" data-shell="home"><b></b><span>回到記帳</span></button>
+  <div id="moment"></div>
+  <div id="hsheet"><button class="grab" aria-label="拉動"></button><div id="hin"></div></div>
+  <main id="scr"></main>
+  <nav id="nav"></nav>
+  <div id="sheet"></div>
+  <div id="pk"></div>
+  <div id="meet"><canvas id="c3"></canvas><div id="talk"></div><button id="mback" class="ib" aria-label="回首頁"><svg class="i" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 5l-7 7 7 7"/></svg></button><div id="pop"></div><div id="card"></div></div>
+  <div id="toast" role="status"></div>
+</div>
+<script src="js/data.js"></script>
+<script src="js/weather.js"></script>
+<script src="js/days.js"></script>
+<script src="js/folks.js"></script>
+<script src="js/quests.js"></script>
+<script src="js/growth.js"></script>
+<script src="js/views.js"></script>
+<script src="js/form.js"></script>
+<script src="js/paper.js"></script>
+<script src="js/settings.js"></script>
+<script src="js/native.js"></script>
+<script src="js/setup.js"></script>
+<script src="js/lock.js"></script>
+<script src="js/habits.js"></script>
+<script src="js/talk.js"></script>
+<script src="js/quest-ui.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/shell.js"></script>
+<script src="js/events.js"></script>
+<script src="js/main.js"></script>
+</body></html>

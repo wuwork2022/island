@@ -1,0 +1,1 @@
+export const{PEOPLE,ZONE,YARD,LOT,GIFTS,CHAT,PAIRS}=window.FOLKS;
