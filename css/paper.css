@@ -23,6 +23,7 @@
 .np .duo h3{font-size:21px;line-height:1.2;margin-bottom:8px}
 .np .rk{display:grid;grid-template-columns:36px 1fr auto;gap:8px;align-items:center;font-weight:700;padding:4px 0}.np .fi{width:36px;height:36px}
 .np .rk:nth-of-type(1){font-size:18px}
+.np .one{margin:0;padding:0;background:none;text-align:left}
 .np .one .fi{width:48px;height:48px;margin:2px 0 6px}.np .one b{display:block;font-size:26px;line-height:1.2;font-weight:800}
 .np .mo{display:grid;grid-template-columns:38px minmax(0,1fr);gap:6px 8px;align-items:center;font-weight:700;font-size:14px;margin-top:10px}.np .mo i{display:block;font-style:normal;height:26px;background:#dfe5f4;padding:0 8px;line-height:26px;white-space:nowrap}.np .mo i.on{background:var(--k);color:#fff}
 .np .isl{grid-template-columns:auto minmax(0,1fr)}.np .isl>h3{border:0;border-right:1px solid var(--l);padding:0 12px 0 0;order:-1;min-height:176px}.np .isl img{width:100%;height:206px;object-fit:cover;object-position:50% 30%;margin-bottom:8px}
